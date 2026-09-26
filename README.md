@@ -6,7 +6,7 @@
 💡 Developing machine learning ,deep learning models, exploring technology, and optimizing study workflows<br/>
                                                                        
 <p align="center">
-  <h3 align="center">A Passionate AI Developer From VietNam 🇻🇳 </h3>
+  <h3 align="center">A Passionate AI Engineer From VietNam 🇻🇳 </h3>
 </p>
 
 <br />
